@@ -15,4 +15,11 @@ def is_vertex_cover(graph: Graph, vertices: list[int], k: int) -> bool:
     Return True only when ``vertices`` is a valid vertex cover of ``graph``
     and the cover contains at most ``k`` vertices.
     """
-    raise NotImplementedError("Implement is_vertex_cover().")
+    if len(vertices) > k:
+        return False
+
+    for edge in graph.edges:
+        if edge[0] not in vertices and edge[1] not in vertices:
+            return False
+
+    return True
