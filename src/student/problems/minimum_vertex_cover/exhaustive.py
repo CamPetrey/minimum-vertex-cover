@@ -29,13 +29,19 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     #     is_vertex_cover(instance, C, len(C))
 
     vertices: list[int] = []
-    for k in range(instance.num_vertices - 1, -1, -1): # Iterate backwards through k - 0
+    found: bool = False
+    for k in range(instance.num_vertices): # Iterate through 1 - n possible vertices
         subsets = combinations(range(instance.num_vertices), k) # Create all possible candidate solutions of k vertices
         for subset in subsets: # For each candidate
+            candidates += 1
             candidate = list(subset)
             if is_vertex_cover(instance, candidate, k): # Pass to verifier
-                vertices = candidate # Set vertices to the most recent (min k) solution 
-            candidates += 1
+                vertices = candidate # Set vertices to the first (min k) solution 
+                found = True
+                break
+
+        if found:
+            break
 
     solution = {
         "size": len(vertices),
