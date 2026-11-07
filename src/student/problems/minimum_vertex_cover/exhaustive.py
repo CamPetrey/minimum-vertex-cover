@@ -9,6 +9,8 @@ from time import perf_counter
 from course.common.graph import Graph
 from .verifier import is_vertex_cover
 
+from itertools import combinations
+
 
 def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     """Return a minimum vertex cover and baseline-search statistics.
@@ -25,7 +27,15 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     # Each time a complete subset C is tested, increment ``candidates`` once.
     # A candidate can be checked with:
     #     is_vertex_cover(instance, C, len(C))
+
     vertices: list[int] = []
+    for k in range(instance.num_vertices - 1, -1, -1): # Iterate backwards through k - 0
+        subsets = combinations(range(instance.num_vertices), k) # Create all possible candidate solutions of k vertices
+        for subset in subsets: # For each candidate
+            candidate = list(subset)
+            if is_vertex_cover(instance, candidate, k): # Pass to verifier
+                vertices = candidate # Set vertices to the most recent (min k) solution 
+            candidates += 1
 
     solution = {
         "size": len(vertices),
