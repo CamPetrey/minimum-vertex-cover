@@ -30,7 +30,7 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
 
     vertices: list[int] = []
     found: bool = False
-    for k in range(instance.num_vertices): # Iterate through 1 - n possible vertices
+    for k in range(instance.num_vertices + 1): # Iterate through 1 - n possible vertices
         subsets = combinations(range(instance.num_vertices), k) # Create all possible candidate solutions of k vertices
         for subset in subsets: # For each candidate
             candidates += 1
