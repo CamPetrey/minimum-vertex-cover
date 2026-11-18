@@ -19,28 +19,41 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     # MVC supports a natural branch on an uncovered edge {u,v}: every cover
     # must contain u or v. Bounds, reductions, and improved branching may be
     # added as long as the method remains exact.
-    bestCover = 999
+    bestCover = float("inf")
+    best_vertices: list[int] = []
 
-    def search(vertices: list[int], edges: tuple[tuple[int, int]]): # Verts in cover, edges not covered.
-        if len(edges) == 0:
-            return vertices
+    def search(vertices: list[int], edges): # Verts in cover, edges not covered.
+        nonlocal bestCover, best_vertices
+
         if len(vertices) >= bestCover:
-            return None
-
-        u = edges[curvert][0]
-        v = edges[curvert][1]
-
-        return min(search(vertices.append(u), edges), search(vertices.append(v), edges))
-
-
+            return
+        
+        if len(edges) == 0:
+            bestCover = len(vertices)
+            best_vertices = vertices
+            return
 
 
+        u, v = edges[0]
+        for vertex in (u, v):
+            cur_cover = vertices + [vertex]
+            remaining_edges = []
+
+            for left, right in edges:
+                if left != vertex and right != vertex:
+                    remaining_edges.append((left, right))
+
+            search(cur_cover, remaining_edges)
+
+        return cur_cover
 
 
-    vertices: list[int] = []
-    for edge in instance.edges:
 
-        sol = search(vertices, instance)
+
+
+
+    search([], tuple(instance.edges))
+    vertices = best_vertices
 
     solution = {
         "size": len(vertices),
