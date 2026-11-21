@@ -10,7 +10,7 @@ from time import perf_counter
 from course.common.graph import Graph
 
 
-def solve(instance: Graph, args: Namespace, attempts) -> tuple[dict, dict]:
+def solve(instance: Graph, args: Namespace, attempts=16) -> tuple[dict, dict]:
     """Return a solution dictionary and a statistics dictionary."""
     start_time = perf_counter()
     if type(attempts) is not int or attempts < 1:
