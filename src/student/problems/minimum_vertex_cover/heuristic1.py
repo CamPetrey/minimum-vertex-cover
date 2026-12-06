@@ -1,50 +1,68 @@
-"""Minimum Vertex Cover — first heuristic solver."""
-
-# STUDENT IMPLEMENTATION FILE — Checkpoint 2
-# Keep the required solve() signature and return structure.
+"""Minimum Vertex Cover using randomized, degree-weighted construction."""
 
 from argparse import Namespace
-import random
+from random import Random
 from time import perf_counter
 
 from course.common.graph import Graph
+from ._random_restarts import solve_with_restarts
 
 
-def solve(instance: Graph, args: Namespace, attempts=16) -> tuple[dict, dict]:
-    """Return a solution dictionary and a statistics dictionary."""
-    start_time = perf_counter()
-    if type(attempts) is not int or attempts < 1:
-        raise ValueError("attempts must be a positive integer")
-    rng = random.Random(getattr(args, "seed", None))
+class _VertexWeights:
+    """Store cumulative weights in a Fenwick tree for sampling and updates."""
 
-    best_vertices = None
-    for _ in range(attempts):
-        edges = list(instance.edges)
-        rng.shuffle(edges)
-        vertices = []
-        selected = set()
-        for u, v in edges:
-            if u in selected or v in selected:
-                continue
-            vertex = rng.choice((u, v))
-            vertices.append(vertex)
-            selected.add(vertex)
+    def __init__(self, weights: list[int]):
+        self.tree = [0, *weights]
+        self.total = sum(weights)
+        self.first_step = 1 << max(0, len(weights).bit_length() - 1)
+        for index in range(1, len(self.tree)):
+            parent = index + (index & -index)
+            if parent < len(self.tree):
+                self.tree[parent] += self.tree[index]
 
-        if best_vertices is None:
-            first_size = len(vertices)
-            best_vertices = vertices
-        elif len(vertices) < len(best_vertices):
-            best_vertices = vertices
+    def add(self, vertex: int, change: int) -> None:
+        self.total += change
+        index = vertex + 1
+        while index < len(self.tree):
+            self.tree[index] += change
+            index += index & -index
 
-    solution = {
-        "size": len(best_vertices),
-        "vertices": best_vertices,
-    }
+    def draw(self, rng: Random) -> int:
+        rank = rng.randrange(self.total)
+        index = 0
+        step = self.first_step
+        while step:
+            next_index = index + step
+            if next_index < len(self.tree) and self.tree[next_index] <= rank:
+                index = next_index
+                rank -= self.tree[index]
+            step >>= 1
+        return index
 
-    statistics = {
-        "time": perf_counter() - start_time,
-        "attempts": attempts,
-        "first_size": first_size,
-    }
 
-    return solution, statistics
+def _construct(instance: Graph, rng: Random, deadline: float) -> list[int] | None:
+    degrees = [instance.degree(vertex) for vertex in range(instance.num_vertices)]
+    # Sampling by degree alone has the probabilities of a uniform uncovered edge
+    # followed by a fair endpoint choice. Squaring gives higher degrees more weight.
+    weights = _VertexWeights([degree ** 2 for degree in degrees])
+    cover = []
+
+    while weights.total:
+        if perf_counter() >= deadline:
+            return None
+        vertex = weights.draw(rng)
+        cover.append(vertex)
+        weights.add(vertex, -(degrees[vertex] ** 2))
+        degrees[vertex] = 0
+        for neighbor in instance.neighbors(vertex):
+            degree = degrees[neighbor]
+            if degree:
+                degrees[neighbor] = degree - 1
+                weights.add(neighbor, (degree - 1) ** 2 - degree ** 2)
+
+    return cover
+
+
+def solve(instance: Graph, args: Namespace, attempts: int | None = None) -> tuple[dict, dict]:
+    """Keep the smallest cover across weighted randomized attempts."""
+    return solve_with_restarts(instance, args, attempts, _construct)
