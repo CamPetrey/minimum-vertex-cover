@@ -10,6 +10,21 @@ from course.common.graph import Graph
 from .bound import lower_bound
 
 
+def _clique_bound(graph: Graph, active_vertices: set[int], cutoff: int) -> int:
+    """Pack disjoint cliques and count the cover vertices they require."""
+    unused = active_vertices.copy()
+    bound = 0
+    while unused and bound < cutoff:
+        vertex = unused.pop()
+        candidates = unused.intersection(graph.neighbors(vertex))
+        while candidates and bound < cutoff:
+            neighbor = candidates.pop()
+            unused.remove(neighbor)
+            bound += 1
+            candidates.intersection_update(graph.neighbors(neighbor))
+    return bound
+
+
 def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     """Return an optimal cover using a selective exact-search strategy."""
     start_time = perf_counter()
@@ -43,9 +58,11 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     bestCover = len(best_vertices)
 
     searches = 0  # Number of search calls required to find the solution
+    clique_prunes = 0
+    matching_calls = 0
 
     def search(vertices: list[int], edges):  # Verts in cover, edges not covered.
-        nonlocal bestCover, best_vertices, searches
+        nonlocal bestCover, best_vertices, searches, clique_prunes, matching_calls
         searches += 1
 
         if len(vertices) >= bestCover:
@@ -57,8 +74,17 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
             return
 
         remaining_graph = Graph.from_edges(instance.num_vertices, edges)
-        if len(vertices) + lower_bound(remaining_graph) >= bestCover:
+        needed = bestCover - len(vertices)
+        active_vertices = {vertex for edge in edges for vertex in edge}
+        if _clique_bound(remaining_graph, active_vertices, needed) >= needed:
+            clique_prunes += 1
             return
+
+        # Each matching edge consumes two distinct active vertices.
+        if needed <= len(active_vertices) // 2:
+            matching_calls += 1
+            if lower_bound(remaining_graph) >= needed:
+                return
 
         # A leaf's neighbor can always be chosen in an optimal remaining cover.
         for vert in range(remaining_graph.num_vertices):
@@ -71,18 +97,15 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
                 search(vertices + [vertex], remaining_edges)
                 return
 
-        u, v = edges[0]
-        for vertex in (u, v):
-            cur_cover = vertices + [vertex]
-            remaining_edges = []
+        vertex = max(active_vertices, key=remaining_graph.degree)
+        # A cover either includes this vertex or includes all of its neighbors.
+        remaining_edges = [edge for edge in edges if vertex not in edge]
+        search(vertices + [vertex], remaining_edges)
 
-            for left, right in edges:
-                if left != vertex and right != vertex:
-                    remaining_edges.append((left, right))
-
-            search(cur_cover, remaining_edges)
-
-        return
+        neighbors = remaining_graph.neighbors(vertex)
+        if len(vertices) + len(neighbors) < bestCover:
+            remaining_edges = [edge for edge in edges if neighbors.isdisjoint(edge)]
+            search(vertices + sorted(neighbors), remaining_edges)
 
     search([], tuple(instance.edges))
     vertices = best_vertices
@@ -95,7 +118,8 @@ def solve(instance: Graph, args: Namespace) -> tuple[dict, dict]:
     statistics = {
         "time": perf_counter() - start_time,
         "searches": searches,
-        # Add one or more clearly defined work counters useful for your report.
+        "clique_prunes": clique_prunes,
+        "matching_calls": matching_calls,
     }
 
     return solution, statistics
