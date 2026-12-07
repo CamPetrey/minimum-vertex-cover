@@ -63,6 +63,16 @@ def _construct(instance: Graph, rng: Random, deadline: float) -> list[int] | Non
     return cover
 
 
-def solve(instance: Graph, args: Namespace, attempts: int | None = None) -> tuple[dict, dict]:
+def solve(
+    instance: Graph,
+    args: Namespace,
+    attempts: int | None = None,
+    *,
+    record_choices: bool = False,
+    profile_attempts: bool = False,
+) -> tuple[dict, dict]:
     """Keep the smallest cover across weighted randomized attempts."""
-    return solve_with_restarts(instance, args, attempts, _construct)
+    return solve_with_restarts(
+        instance, args, attempts, _construct,
+        record_choices=record_choices, profile_attempts=profile_attempts,
+    )
