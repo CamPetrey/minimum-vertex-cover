@@ -273,20 +273,23 @@ func writePNG<V: View>(_ view: V, to url: URL) throws {
 
 @MainActor
 func main() throws {
-    guard CommandLine.arguments.count == 2 else {
+    guard (2...3).contains(CommandLine.arguments.count) else {
         throw CocoaError(.fileReadInvalidFileName)
     }
     let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
+    let output = CommandLine.arguments.count == 3
+        ? URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true)
+        : root
     let decoder = JSONDecoder()
     let learning = root.appendingPathComponent("learning-summary.json")
     if FileManager.default.fileExists(atPath: learning.path) {
         let rows = try decoder.decode([LearningRow].self, from: Data(contentsOf: learning))
-        try writePNG(LearningFigure(rows: rows), to: root.appendingPathComponent("training-time.png"))
+        try writePNG(LearningFigure(rows: rows), to: output.appendingPathComponent("training-time.png"))
     }
     let architecture = root.appendingPathComponent("architecture.json")
     if FileManager.default.fileExists(atPath: architecture.path) {
         let rows = try decoder.decode([ShapeRow].self, from: Data(contentsOf: architecture))
-        try writePNG(ArchitectureFigure(rows: rows), to: root.appendingPathComponent("layers-and-width.png"))
+        try writePNG(ArchitectureFigure(rows: rows), to: output.appendingPathComponent("layers-and-width.png"))
     }
 }
 
