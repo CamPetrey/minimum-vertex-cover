@@ -73,10 +73,14 @@ def score_vertices(
 ) -> list[float]:
     """Run the same network on all vertices and return scores in vertex order."""
     scores = []
+    score_by_features: dict[tuple[float, ...], float] = {}
     for features in node_features(graph, model.neighbor_rounds, deadline=deadline):
         if deadline is not None and perf_counter() >= deadline:
             raise TimeoutError
-        _, score = forward(model, features)
+        score = score_by_features.get(features)
+        if score is None:
+            _, score = forward(model, features)
+            score_by_features[features] = score
         scores.append(score)
 
     return scores

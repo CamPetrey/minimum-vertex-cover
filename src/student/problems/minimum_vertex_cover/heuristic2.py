@@ -4,6 +4,7 @@
 # Keep the required solve() signature and return structure.
 
 from argparse import Namespace
+from bisect import bisect_right
 from collections.abc import Iterator
 from math import isfinite
 from time import perf_counter
@@ -13,23 +14,21 @@ from ._random_restarts import DEFAULT_TIME_BUDGET
 from .gnn.model import cover_from_scores, score_vertices
 from .gnn.weights import frozen_model
 
-# The historical retry study imports this setting for its noise baseline.
-NOISE_LEVELS = (0.15, 0.5, 1.5)
-
 
 def _score_swap_pairs(scores: list[float], deadline: float) -> Iterator[tuple[int, int]]:
     ranked = sorted(range(len(scores)), key=lambda vertex: (scores[vertex], vertex))
+    ranked_scores = [scores[vertex] for vertex in ranked]
+    first_unequal = 0
     for i in range(len(ranked) - 1):
-        left = ranked[i]
-        if scores[left] == scores[ranked[-1]]:
-            # This entire suffix has the same score.
-            return
-        for j in range(i + 1, len(ranked)):
+        if i == first_unequal:
+            # Find the end of this tie group once for all its anchors.
+            first_unequal = bisect_right(ranked_scores, ranked_scores[i], lo=i + 1)
+            if first_unequal == len(ranked):
+                return
+        for j in range(first_unequal, len(ranked)):
             if perf_counter() >= deadline:
                 return
-            right = ranked[j]
-            if scores[left] != scores[right]:
-                yield left, right
+            yield ranked[i], ranked[j]
 
 
 def solve(
