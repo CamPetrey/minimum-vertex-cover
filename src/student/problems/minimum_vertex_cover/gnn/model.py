@@ -83,7 +83,8 @@ def score_vertices(
 
 
 def cover_from_scores(
-    graph: Graph, scores: Sequence[float], *, deadline: float | None = None
+    graph: Graph, scores: Sequence[float], *, deadline: float | None = None,
+    removal_order: list[int] | None = None,
 ) -> list[int]:
     """Remove low-scoring vertices whenever every neighbor stays in the cover."""
     in_cover = [True] * graph.num_vertices
@@ -104,6 +105,8 @@ def cover_from_scores(
                 break
         if can_remove:
             in_cover[vertex] = False
+            if removal_order is not None:
+                removal_order.append(vertex)
 
     cover = []
     for vertex in range(graph.num_vertices):
