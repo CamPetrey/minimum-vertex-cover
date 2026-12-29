@@ -1,0 +1,299 @@
+{
+  "vertices": 8,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "attempt_limit": 32,
+  "points": [
+    {
+      "heuristic": "h1",
+      "edges": 5,
+      "bipartite": false,
+      "graphs": 8,
+      "median_microseconds": 231.60362616181374,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 5,
+      "bipartite": true,
+      "graphs": 16,
+      "median_microseconds": 214.93807435035706,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 6,
+      "bipartite": false,
+      "graphs": 24,
+      "median_microseconds": 228.08369249105453,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 6,
+      "bipartite": true,
+      "graphs": 32,
+      "median_microseconds": 228.5209484398365,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 7,
+      "bipartite": false,
+      "graphs": 70,
+      "median_microseconds": 252.7083270251751,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 7,
+      "bipartite": true,
+      "graphs": 45,
+      "median_microseconds": 250.25010108947754,
+      "median_attempts": 32
+    },
+    {
+      "heuristic": "h1",
+      "edges": 8,
+      "bipartite": false,
+      "graphs": 169,
+      "median_microseconds": 271.5000882744789,
+      "median_attempts": 32
+    },
+    {
+      "heuristic": "h1",
+      "edges": 8,
+      "bipartite": true,
+      "graphs": 52,
+      "median_microseconds": 265.4995769262314,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 9,
+      "bipartite": false,
+      "graphs": 354,
+      "median_microseconds": 287.2711047530174,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 9,
+      "bipartite": true,
+      "graphs": 48,
+      "median_microseconds": 281.7511558532715,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 10,
+      "bipartite": false,
+      "graphs": 623,
+      "median_microseconds": 301.75037682056427,
+      "median_attempts": 32
+    },
+    {
+      "heuristic": "h1",
+      "edges": 10,
+      "bipartite": true,
+      "graphs": 40,
+      "median_microseconds": 292.83342882990837,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 11,
+      "bipartite": false,
+      "graphs": 956,
+      "median_microseconds": 320.4583190381527,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 11,
+      "bipartite": true,
+      "graphs": 24,
+      "median_microseconds": 310.0628964602947,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 12,
+      "bipartite": false,
+      "graphs": 1296,
+      "median_microseconds": 337.8535620868206,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 12,
+      "bipartite": true,
+      "graphs": 16,
+      "median_microseconds": 328.6045975983143,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 13,
+      "bipartite": false,
+      "graphs": 1550,
+      "median_microseconds": 354.8339009284973,
+      "median_attempts": 32.0
+    },
+    {
+      "heuristic": "h1",
+      "edges": 13,
+      "bipartite": true,
+      "graphs": 7,
+      "median_microseconds": 341.16674214601517,
+      "median_attempts": 32
+    },
+    {
+      "heuristic": "h2",
+      "edges": 5,
+      "bipartite": false,
+      "graphs": 8,
+      "median_microseconds": 64.47872146964073,
+      "median_attempts": 9.5
+    },
+    {
+      "heuristic": "h2",
+      "edges": 5,
+      "bipartite": true,
+      "graphs": 16,
+      "median_microseconds": 35.812146961688995,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 6,
+      "bipartite": false,
+      "graphs": 24,
+      "median_microseconds": 67.12507456541061,
+      "median_attempts": 16.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 6,
+      "bipartite": true,
+      "graphs": 32,
+      "median_microseconds": 36.41657531261444,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 7,
+      "bipartite": false,
+      "graphs": 70,
+      "median_microseconds": 47.250185161828995,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 7,
+      "bipartite": true,
+      "graphs": 45,
+      "median_microseconds": 39.16583955287933,
+      "median_attempts": 2
+    },
+    {
+      "heuristic": "h2",
+      "edges": 8,
+      "bipartite": false,
+      "graphs": 169,
+      "median_microseconds": 46.33422940969467,
+      "median_attempts": 2
+    },
+    {
+      "heuristic": "h2",
+      "edges": 8,
+      "bipartite": true,
+      "graphs": 52,
+      "median_microseconds": 40.75001925230026,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 9,
+      "bipartite": false,
+      "graphs": 354,
+      "median_microseconds": 50.95824599266052,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 9,
+      "bipartite": true,
+      "graphs": 48,
+      "median_microseconds": 41.083432734012604,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 10,
+      "bipartite": false,
+      "graphs": 623,
+      "median_microseconds": 105.20871728658676,
+      "median_attempts": 23
+    },
+    {
+      "heuristic": "h2",
+      "edges": 10,
+      "bipartite": true,
+      "graphs": 40,
+      "median_microseconds": 41.208695620298386,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 11,
+      "bipartite": false,
+      "graphs": 956,
+      "median_microseconds": 113.23019862174988,
+      "median_attempts": 26.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 11,
+      "bipartite": true,
+      "graphs": 24,
+      "median_microseconds": 39.85408693552017,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 12,
+      "bipartite": false,
+      "graphs": 1296,
+      "median_microseconds": 117.06259101629257,
+      "median_attempts": 27.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 12,
+      "bipartite": true,
+      "graphs": 16,
+      "median_microseconds": 42.729079723358154,
+      "median_attempts": 2.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 13,
+      "bipartite": false,
+      "graphs": 1550,
+      "median_microseconds": 121.54225260019302,
+      "median_attempts": 27.0
+    },
+    {
+      "heuristic": "h2",
+      "edges": 13,
+      "bipartite": true,
+      "graphs": 7,
+      "median_microseconds": 40.082260966300964,
+      "median_attempts": 2
+    }
+  ]
+}

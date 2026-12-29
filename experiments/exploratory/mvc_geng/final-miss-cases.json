@@ -1,0 +1,4689 @@
+[
+  {
+    "graph_id": "mvc_geng_n8_g003580",
+    "n": 8,
+    "graph6": "G?qbfO",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 4,
+      "vertices": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 4,
+        "vertices": [
+          7,
+          6,
+          4,
+          5
+        ],
+        "time": 0.00033004116266965866,
+        "attempts": 32,
+        "first_size": 4,
+        "first_choices": [
+          7,
+          6,
+          4,
+          5
+        ],
+        "attempt_sizes": [
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          5,
+          4,
+          5,
+          6,
+          5,
+          5,
+          6,
+          5,
+          5,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00013645831495523453,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          5,
+          1
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          5
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 5
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 3,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          4,
+          6,
+          0,
+          7,
+          5
+        ],
+        "time": 0.0003803335130214691,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          1,
+          4,
+          6,
+          5,
+          0,
+          7
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00025670789182186127,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          5,
+          1
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          5
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 5
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 3,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 4,
+        "vertices": [
+          4,
+          7,
+          6,
+          5
+        ],
+        "time": 0.0006509171798825264,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          6,
+          0,
+          7,
+          5,
+          4
+        ],
+        "attempt_sizes": [
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          4,
+          5,
+          5,
+          4,
+          5,
+          4,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          5,
+          4,
+          5,
+          5,
+          5,
+          6,
+          5,
+          4
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 0
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00013583339750766754,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          5,
+          1
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          5
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 5
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 3,
+          "vertex": 5
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 11,
+      "degrees": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 1,
+      "isolates": 0,
+      "triangles": 2,
+      "max_degree_tied": false
+    },
+    "all_optimal_covers": [
+      [
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g003583",
+    "n": 8,
+    "graph6": "G?qbbo",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 4,
+      "vertices": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 4,
+        "vertices": [
+          7,
+          6,
+          4,
+          5
+        ],
+        "time": 0.00033499952405691147,
+        "attempts": 32,
+        "first_size": 4,
+        "first_choices": [
+          7,
+          6,
+          4,
+          5
+        ],
+        "attempt_sizes": [
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          6,
+          5,
+          4,
+          5,
+          5,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          4
+        ]
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 5.633290857076645e-05,
+        "attempts": 2,
+        "first_size": 4,
+        "gnn_first_size": 4,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "attempt_sizes": [
+          4,
+          4
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          1,
+          5,
+          7,
+          6,
+          0
+        ],
+        "time": 0.00033720768988132477,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          1,
+          5,
+          7,
+          6,
+          0
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 5.0708651542663574e-05,
+        "attempts": 2,
+        "first_size": 4,
+        "gnn_first_size": 4,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "attempt_sizes": [
+          4,
+          4
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 4,
+        "vertices": [
+          4,
+          7,
+          6,
+          5
+        ],
+        "time": 0.00032070931047201157,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          6,
+          1,
+          5,
+          7,
+          4
+        ],
+        "attempt_sizes": [
+          5,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          4,
+          4,
+          5,
+          4,
+          5,
+          5,
+          6,
+          6,
+          5,
+          4,
+          5,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 4,
+        "vertices": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 4.6292319893836975e-05,
+        "attempts": 2,
+        "first_size": 4,
+        "gnn_first_size": 4,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "attempt_sizes": [
+          4,
+          4
+        ]
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 11,
+      "degrees": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 1,
+      "max_degree_tied": false
+    },
+    "all_optimal_covers": [
+      [
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011299",
+    "n": 8,
+    "graph6": "GEjve{",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          6,
+          5,
+          4,
+          3,
+          7
+        ],
+        "time": 0.0005172500386834145,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          6,
+          5,
+          4,
+          3,
+          7
+        ],
+        "attempt_sizes": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          5,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00016058329492807388,
+        "attempts": 29,
+        "first_size": 5,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          2,
+          1,
+          0
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 4
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          7,
+          0,
+          3,
+          6,
+          5,
+          4
+        ],
+        "time": 0.0005218330770730972,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          0,
+          3,
+          6,
+          5,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7
+        ],
+        "first_first_incompatible_choice": {
+          "step": 4,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00015391595661640167,
+        "attempts": 29,
+        "first_size": 5,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          2,
+          1,
+          0
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 4
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          3,
+          6,
+          4,
+          7,
+          5
+        ],
+        "time": 0.0007229158654808998,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          6,
+          7,
+          4,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 0
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00017012469470500946,
+        "attempts": 29,
+        "first_size": 5,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          2,
+          1,
+          0
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 4
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 18,
+      "degrees": [
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 13,
+      "max_degree_tied": false
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011648",
+    "n": 8,
+    "graph6": "GEnvRk",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          6,
+          5,
+          4,
+          3,
+          7
+        ],
+        "time": 0.0005847085267305374,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          6,
+          5,
+          4,
+          3,
+          7
+        ],
+        "attempt_sizes": [
+          5,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          7,
+          5,
+          6,
+          7,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6
+        ]
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00019383244216442108,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          1,
+          0,
+          2
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          7,
+          0,
+          3,
+          5,
+          6,
+          2
+        ],
+        "time": 0.0008394168689846992,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          0,
+          3,
+          5,
+          6,
+          2
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          6,
+          6,
+          6,
+          7,
+          6,
+          7,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          7,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 0
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00028637517243623734,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          1,
+          0,
+          2
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          3,
+          6,
+          5,
+          4,
+          7
+        ],
+        "time": 0.000896708108484745,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          7,
+          4,
+          6,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          7,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          7,
+          5,
+          7,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 0
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.0003852918744087219,
+        "attempts": 30,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          0,
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          1,
+          0,
+          2
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 18,
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 11,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011746",
+    "n": 8,
+    "graph6": "GQhVTk",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 6,
+        "vertices": [
+          4,
+          7,
+          6,
+          3,
+          1,
+          0
+        ],
+        "time": 0.0004971250891685486,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          4,
+          7,
+          6,
+          3,
+          1,
+          0
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 4
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "time": 0.00015300046652555466,
+        "attempts": 26,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          1,
+          4,
+          7
+        ],
+        "gnn_removal_order": [
+          4,
+          1,
+          7
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          0,
+          2,
+          6,
+          5,
+          3
+        ],
+        "time": 0.000489208847284317,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          6,
+          0,
+          5,
+          4,
+          7,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 4,
+          "vertex": 4
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "time": 0.00014404114335775375,
+        "attempts": 26,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          1,
+          4,
+          7
+        ],
+        "gnn_removal_order": [
+          4,
+          1,
+          7
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          3,
+          0,
+          6,
+          5,
+          2
+        ],
+        "time": 0.0004815831780433655,
+        "attempts": 32,
+        "first_size": 5,
+        "first_choices": [
+          3,
+          0,
+          6,
+          5,
+          2
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "time": 0.0001382920891046524,
+        "attempts": 26,
+        "first_size": 5,
+        "gnn_first_size": 5,
+        "matching_lower_bound": 4,
+        "degree_removal_order": [
+          1,
+          4,
+          7
+        ],
+        "gnn_removal_order": [
+          4,
+          1,
+          7
+        ],
+        "attempt_sizes": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 15,
+      "degrees": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 9,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        2,
+        3,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011842",
+    "n": 8,
+    "graph6": "GQjRd[",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          0,
+          7,
+          3,
+          1,
+          2
+        ],
+        "time": 0.0005307924002408981,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          4,
+          7,
+          5,
+          6,
+          1,
+          0
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          5
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 4
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.0001648329198360443,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          4
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          0,
+          7,
+          1,
+          2,
+          3
+        ],
+        "time": 0.0005374578759074211,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          1,
+          2,
+          7,
+          4,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          5,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00015674997121095657,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          4
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          7,
+          0,
+          3,
+          1,
+          2
+        ],
+        "time": 0.0006122924387454987,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          3,
+          0,
+          6,
+          7,
+          5,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 3,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00015425030142068863,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          4
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 15,
+      "degrees": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 8,
+      "max_degree_tied": false
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011865",
+    "n": 8,
+    "graph6": "GQjVVo",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          3,
+          4,
+          1,
+          0,
+          2
+        ],
+        "time": 0.0005627907812595367,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          6,
+          5,
+          2,
+          1,
+          0
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          7
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 7
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 6,
+        "vertices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.0001821666955947876,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 3
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        "time": 0.0005549164488911629,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          0,
+          5,
+          6,
+          7,
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          6,
+          7,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.0001782495528459549,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 3
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "time": 0.0005539590492844582,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          4,
+          6,
+          7,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          7,
+          5,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 6,
+        "vertices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00016291718930006027,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          3,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 3
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 16,
+      "degrees": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 9,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011955",
+    "n": 8,
+    "graph6": "GQjvek",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          3,
+          2,
+          7
+        ],
+        "time": 0.0005627498030662537,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          6,
+          5,
+          7,
+          2,
+          1,
+          0
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "time": 0.00017304159700870514,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          7,
+          2,
+          3,
+          0,
+          1
+        ],
+        "time": 0.0005610007792711258,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          0,
+          3,
+          6,
+          5,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 4,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "time": 0.00016679242253303528,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 6,
+        "vertices": [
+          5,
+          0,
+          6,
+          3,
+          7,
+          4
+        ],
+        "time": 0.0005758749321103096,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          6,
+          3,
+          7,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        "time": 0.00016116630285978317,
+        "attempts": 28,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          4,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 17,
+      "degrees": [
+        2,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 12,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011958",
+    "n": 8,
+    "graph6": "GQjva{",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          7,
+          0,
+          3,
+          1,
+          2
+        ],
+        "time": 0.0005605006590485573,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          6,
+          7,
+          4,
+          5,
+          1,
+          0
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00015845801681280136,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          0,
+          7,
+          2,
+          1,
+          3
+        ],
+        "time": 0.0005564996972680092,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          0,
+          3,
+          6,
+          5,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 4,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00019037537276744843,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          7,
+          3,
+          2,
+          0,
+          1
+        ],
+        "time": 0.0005784584209322929,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          6,
+          7,
+          4,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 6,
+        "vertices": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00016120914369821548,
+        "attempts": 27,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          4,
+          1
+        ],
+        "gnn_removal_order": [
+          1,
+          4
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 2,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 17,
+      "degrees": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 10,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    ]
+  },
+  {
+    "graph_id": "mvc_geng_n8_g011964",
+    "n": 8,
+    "graph6": "GQjuvo",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "optimum": {
+      "size": 5,
+      "vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "trials": [
+      {
+        "heuristic": "h1",
+        "seed": 11,
+        "size": 5,
+        "vertices": [
+          2,
+          0,
+          3,
+          4,
+          1
+        ],
+        "time": 0.0005646673962473869,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          6,
+          5,
+          7,
+          4,
+          3,
+          2
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 6
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 11,
+        "size": 6,
+        "vertices": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00041137542575597763,
+        "attempts": 26,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 29,
+        "size": 5,
+        "vertices": [
+          4,
+          3,
+          1,
+          0,
+          2
+        ],
+        "time": 0.0012247497215867043,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          7,
+          0,
+          4,
+          3,
+          1,
+          5
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          6,
+          5,
+          6,
+          5,
+          5
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 7
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 29,
+        "size": 6,
+        "vertices": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.0003082500770688057,
+        "attempts": 26,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      },
+      {
+        "heuristic": "h1",
+        "seed": 47,
+        "size": 5,
+        "vertices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "time": 0.0007638335227966309,
+        "attempts": 32,
+        "first_size": 6,
+        "first_choices": [
+          5,
+          0,
+          4,
+          7,
+          6,
+          3
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 5
+        }
+      },
+      {
+        "heuristic": "h2",
+        "seed": 47,
+        "size": 6,
+        "vertices": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "time": 0.00020920950919389725,
+        "attempts": 26,
+        "first_size": 6,
+        "gnn_first_size": 6,
+        "matching_lower_bound": 3,
+        "degree_removal_order": [
+          1,
+          2
+        ],
+        "gnn_removal_order": [
+          2,
+          1
+        ],
+        "attempt_sizes": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "degree_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 1
+        },
+        "gnn_first_incompatible_choice": {
+          "step": 1,
+          "vertex": 2
+        }
+      }
+    ],
+    "structure": {
+      "n": 8,
+      "m": 17,
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "components": [
+        8
+      ],
+      "bipartite": false,
+      "leaves": 0,
+      "isolates": 0,
+      "triangles": 9,
+      "max_degree_tied": true
+    },
+    "all_optimal_covers": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ]
+  }
+]

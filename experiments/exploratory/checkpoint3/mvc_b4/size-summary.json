@@ -1,0 +1,72 @@
+{
+  "max_training_vertices": 15,
+  "graphs_per_size": 24,
+  "expected_degree": 4,
+  "max_block_vertices": 30,
+  "budget_seconds": 0.1,
+  "points": [
+    {
+      "vertices": 10,
+      "degree_mean_gap_percent": 0.0,
+      "degree_mean_extra_vertices": 0,
+      "gnn_mean_gap_percent": 0.0,
+      "gnn_mean_extra_vertices": 0
+    },
+    {
+      "vertices": 15,
+      "degree_mean_gap_percent": 0.0,
+      "degree_mean_extra_vertices": 0,
+      "gnn_mean_gap_percent": 0.0,
+      "gnn_mean_extra_vertices": 0
+    },
+    {
+      "vertices": 20,
+      "degree_mean_gap_percent": 0.0,
+      "degree_mean_extra_vertices": 0,
+      "gnn_mean_gap_percent": 0.37878787878787884,
+      "gnn_mean_extra_vertices": 0.041666666666666664
+    },
+    {
+      "vertices": 30,
+      "degree_mean_gap_percent": 0.0,
+      "degree_mean_extra_vertices": 0,
+      "gnn_mean_gap_percent": 0.0,
+      "gnn_mean_extra_vertices": 0
+    },
+    {
+      "vertices": 60,
+      "degree_mean_gap_percent": 1.7636250252583214,
+      "degree_mean_extra_vertices": 0.5,
+      "gnn_mean_gap_percent": 0.2777777777777778,
+      "gnn_mean_extra_vertices": 0.08333333333333333
+    },
+    {
+      "vertices": 120,
+      "degree_mean_gap_percent": 6.69255134358942,
+      "degree_mean_extra_vertices": 3.9166666666666665,
+      "gnn_mean_gap_percent": 0.43242527588208785,
+      "gnn_mean_extra_vertices": 0.25
+    },
+    {
+      "vertices": 240,
+      "degree_mean_gap_percent": 11.266047569822552,
+      "degree_mean_extra_vertices": 13.041666666666666,
+      "gnn_mean_gap_percent": 0.7806743701927238,
+      "gnn_mean_extra_vertices": 0.9166666666666666
+    },
+    {
+      "vertices": 480,
+      "degree_mean_gap_percent": 14.529132112566508,
+      "degree_mean_extra_vertices": 33.583333333333336,
+      "gnn_mean_gap_percent": 1.0256169381454245,
+      "gnn_mean_extra_vertices": 2.375
+    },
+    {
+      "vertices": 960,
+      "degree_mean_gap_percent": 16.538472102727,
+      "degree_mean_extra_vertices": 76.45833333333333,
+      "gnn_mean_gap_percent": 1.7462642440019442,
+      "gnn_mean_extra_vertices": 8.083333333333334
+    }
+  ]
+}

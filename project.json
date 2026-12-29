@@ -1,0 +1,14 @@
+{
+  "team_name": "Caffeine Team",
+  "team_members": [
+    {
+      "name": "Cam Petrey"
+    }
+  ],
+  "project_preferences": [
+    "traveling_salesperson",
+    "minimum_graph_coloring",
+    "minimum_vertex_cover"
+  ],
+  "assigned_problem": "minimum_vertex_cover"
+}

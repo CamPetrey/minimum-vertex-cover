@@ -1,0 +1,2574 @@
+{
+  "patterns": [
+    {
+      "graph6": "G?~vf_",
+      "graph_id": "mvc_geng_n8_g005614",
+      "missing_edges": 0,
+      "missing_cells": [],
+      "missing_degree_sequence": [],
+      "pattern": "Complete",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zvf_",
+      "graph_id": "mvc_geng_n8_g005537",
+      "missing_edges": 1,
+      "missing_cells": [
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        1,
+        1
+      ],
+      "pattern": "One missing edge",
+      "optimum": 4,
+      "gnn_cover": 6,
+      "gnn_removed": [
+        3,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 2,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 6,
+      "tie_max_cover": 6,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zVf_",
+      "graph_id": "mvc_geng_n8_g005457",
+      "missing_edges": 2,
+      "missing_cells": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "Two disjoint edges",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 6,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zff_",
+      "graph_id": "mvc_geng_n8_g005396",
+      "missing_edges": 2,
+      "missing_cells": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        1,
+        1
+      ],
+      "pattern": "Two edges share an endpoint",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zTf_",
+      "graph_id": "mvc_geng_n8_g005439",
+      "missing_edges": 3,
+      "missing_cells": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "Three disjoint edges",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 6,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zef_",
+      "graph_id": "mvc_geng_n8_g005363",
+      "missing_edges": 3,
+      "missing_cells": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "Two touching, one separate",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?rff_",
+      "graph_id": "mvc_geng_n8_g004233",
+      "missing_edges": 3,
+      "missing_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "Three-edge path",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zfF_",
+      "graph_id": "mvc_geng_n8_g005353",
+      "missing_edges": 3,
+      "missing_cells": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "pattern": "Three edges share one endpoint",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?zTb_",
+      "graph_id": "mvc_geng_n8_g005438",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 6,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qrf_",
+      "graph_id": "mvc_geng_n8_g004455",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        2,
+        3,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 3,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ovf_",
+      "graph_id": "mvc_geng_n8_g004084",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qvF_",
+      "graph_id": "mvc_geng_n8_g004367",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qtf_",
+      "graph_id": "mvc_geng_n8_g004421",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ref_",
+      "graph_id": "mvc_geng_n8_g004209",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        4,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?rFf_",
+      "graph_id": "mvc_geng_n8_g003404",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`vf_",
+      "graph_id": "mvc_geng_n8_g002930",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 4,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?rfF_",
+      "graph_id": "mvc_geng_n8_g004192",
+      "missing_edges": 4,
+      "missing_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qrf?",
+      "graph_id": "mvc_geng_n8_g004453",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 3,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qrd_",
+      "graph_id": "mvc_geng_n8_g004454",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 5,
+      "h1_first_misses": 3,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qbf_",
+      "graph_id": "mvc_geng_n8_g003579",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ovF_",
+      "graph_id": "mvc_geng_n8_g003932",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?opuK",
+      "graph_id": "mvc_geng_n8_g004064",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "GCQf?{",
+      "graph_id": "mvc_geng_n8_g005785",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        2,
+        3,
+        1
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 3,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`vF_",
+      "graph_id": "mvc_geng_n8_g002836",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`rf_",
+      "graph_id": "mvc_geng_n8_g002879",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 4,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`ff_",
+      "graph_id": "mvc_geng_n8_g002186",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?bef_",
+      "graph_id": "mvc_geng_n8_g002537",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 0,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?bf?{",
+      "graph_id": "mvc_geng_n8_g002518",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?bfF_",
+      "graph_id": "mvc_geng_n8_g002505",
+      "missing_edges": 5,
+      "missing_cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 0,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qbe_",
+      "graph_id": "mvc_geng_n8_g003574",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        4,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ovE_",
+      "graph_id": "mvc_geng_n8_g003923",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        4,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ovD_",
+      "graph_id": "mvc_geng_n8_g003924",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?opuG",
+      "graph_id": "mvc_geng_n8_g004053",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?r@f_",
+      "graph_id": "mvc_geng_n8_g003386",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qaf_",
+      "graph_id": "mvc_geng_n8_g003518",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        4,
+        2,
+        3
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "GCOf?{",
+      "graph_id": "mvc_geng_n8_g005657",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "max_removals": 4,
+      "first_mixed_step": null,
+      "max_removals_after_crossing": null,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 5,
+      "h1_first_misses": 3,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qbf?",
+      "graph_id": "mvc_geng_n8_g003573",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?ovF?",
+      "graph_id": "mvc_geng_n8_g003922",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        4,
+        3,
+        6,
+        7
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?bBf_",
+      "graph_id": "mvc_geng_n8_g001411",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`ef_",
+      "graph_id": "mvc_geng_n8_g001835",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`bf_",
+      "graph_id": "mvc_geng_n8_g001895",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 5,
+      "gnn_removed": [
+        3,
+        5,
+        4
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 3,
+      "first_irrecoverable_step": 2,
+      "tie_min_cover": 5,
+      "tie_max_cover": 5,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?qbF_",
+      "graph_id": "mvc_geng_n8_g003487",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`cjS",
+      "graph_id": "mvc_geng_n8_g002097",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`vF?",
+      "graph_id": "mvc_geng_n8_g002835",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`fF_",
+      "graph_id": "mvc_geng_n8_g001789",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        6,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?`Ff_",
+      "graph_id": "mvc_geng_n8_g001176",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?bFF_",
+      "graph_id": "mvc_geng_n8_g001378",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "pattern": "See missing cells",
+      "optimum": 4,
+      "gnn_cover": 4,
+      "gnn_removed": [
+        3,
+        4,
+        2,
+        5
+      ],
+      "max_removals": 4,
+      "first_mixed_step": 2,
+      "max_removals_after_crossing": 4,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 4,
+      "tie_max_cover": 4,
+      "h1_first_misses": 1,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    },
+    {
+      "graph6": "G?Bf?{",
+      "graph_id": "mvc_geng_n8_g000719",
+      "missing_edges": 6,
+      "missing_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "missing_degree_sequence": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "pattern": "See missing cells",
+      "optimum": 3,
+      "gnn_cover": 3,
+      "gnn_removed": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "max_removals": 5,
+      "first_mixed_step": 3,
+      "max_removals_after_crossing": 5,
+      "first_irrecoverable_step": null,
+      "tie_min_cover": 3,
+      "tie_max_cover": 3,
+      "h1_first_misses": 2,
+      "h1_final_misses": 0,
+      "h2_final_misses": 0
+    }
+  ],
+  "distribution": {
+    "selected_trials": 879,
+    "total_trials": 37038,
+    "best_mean": 0.013651877133105802,
+    "first_mean": 1.0034129692832765,
+    "q1": 0.7199999999999998,
+    "median": 0.7999999999999998,
+    "q3": 0.833333333333333,
+    "low": 0.5517241379310347,
+    "high": 1,
+    "mean": 0.7721177939992508,
+    "max": 1.333333333333333,
+    "outlier_values": [
+      {
+        "gap": 0.2142857142857144,
+        "trials": 3
+      },
+      {
+        "gap": 0.35714285714285676,
+        "trials": 9
+      },
+      {
+        "gap": 0.43478260869565233,
+        "trials": 3
+      },
+      {
+        "gap": 0.45454545454545414,
+        "trials": 9
+      },
+      {
+        "gap": 0.47826086956521774,
+        "trials": 3
+      },
+      {
+        "gap": 0.5172413793103452,
+        "trials": 3
+      },
+      {
+        "gap": 0.5333333333333332,
+        "trials": 3
+      },
+      {
+        "gap": 0.5384615384615383,
+        "trials": 3
+      },
+      {
+        "gap": 0.5454545454545459,
+        "trials": 12
+      },
+      {
+        "gap": 1.333333333333333,
+        "trials": 3
+      }
+    ]
+  },
+  "relabeling": {
+    "graph6": "G?zVf_",
+    "seed": 11,
+    "new_ids": [
+      3,
+      4,
+      1,
+      7,
+      6,
+      0,
+      2,
+      5
+    ],
+    "original": {
+      "optimum": 4,
+      "first_gnn_size": 4,
+      "final_size": 4,
+      "gnn_removal_order": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "relabeled": {
+      "optimum": 4,
+      "first_gnn_size": 6,
+      "final_size": 4,
+      "gnn_removal_order": [
+        0,
+        1
+      ]
+    }
+  }
+}

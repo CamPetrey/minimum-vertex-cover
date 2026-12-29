@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "problem": "minimum_vertex_cover",
+  "objective": "minimize",
+  "bound_kind": "lower",
+  "description": "Supplemental MVC B3 heuristic2 trials using the course structure instances and settings.",
+  "suites": {
+    "structure": [
+      {
+        "id": "sparse_r1",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_sparse_r1.txt",
+        "n": 300,
+        "m": 741,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.016522
+      },
+      {
+        "id": "sparse_r2",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_sparse_r2.txt",
+        "n": 300,
+        "m": 741,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.016522
+      },
+      {
+        "id": "sparse_r3",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_sparse_r3.txt",
+        "n": 300,
+        "m": 789,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.017592
+      },
+      {
+        "id": "medium_r1",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_medium_r1.txt",
+        "n": 300,
+        "m": 2690,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.059978
+      },
+      {
+        "id": "medium_r2",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_medium_r2.txt",
+        "n": 300,
+        "m": 2668,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.059487
+      },
+      {
+        "id": "medium_r3",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_medium_r3.txt",
+        "n": 300,
+        "m": 2764,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.061628
+      },
+      {
+        "id": "dense_r1",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_dense_r1.txt",
+        "n": 300,
+        "m": 7607,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.16961
+      },
+      {
+        "id": "dense_r2",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_dense_r2.txt",
+        "n": 300,
+        "m": 7698,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.171639
+      },
+      {
+        "id": "dense_r3",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/structure_dense_r3.txt",
+        "n": 300,
+        "m": 7609,
+        "known_optimum": 120,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "edge_density",
+        "structure_value": 0.169654
+      }
+    ]
+  }
+}

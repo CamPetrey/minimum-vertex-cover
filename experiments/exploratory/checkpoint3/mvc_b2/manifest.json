@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "problem": "minimum_vertex_cover",
+  "objective": "minimize",
+  "bound_kind": "lower",
+  "description": "Supplemental MVC B2 heuristic2 trials and one open PACE instance, using course settings.",
+  "suites": {
+    "quality_known": [
+      {
+        "id": "quality_n120_k40",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/quality_bipartite_n120_k40.txt",
+        "n": 120,
+        "m": 400,
+        "known_optimum": 40,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      },
+      {
+        "id": "quality_n200_k70",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/quality_bipartite_n200_k70.txt",
+        "n": 200,
+        "m": 840,
+        "known_optimum": 70,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      },
+      {
+        "id": "quality_n300_k100",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/quality_bipartite_n300_k100.txt",
+        "n": 300,
+        "m": 1500,
+        "known_optimum": 100,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      }
+    ],
+    "heuristic_scale": [
+      {
+        "id": "scale_n500_k150",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/scale_bipartite_n500_k150.txt",
+        "n": 500,
+        "m": 1500,
+        "known_optimum": 150,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      },
+      {
+        "id": "scale_n2000_k600",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/scale_bipartite_n2000_k600.txt",
+        "n": 2000,
+        "m": 7200,
+        "known_optimum": 600,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      },
+      {
+        "id": "scale_n5000_k1500",
+        "file": "../../../../benchmarks/minimum_vertex_cover/instances/scale_bipartite_n5000_k1500.txt",
+        "n": 5000,
+        "m": 22500,
+        "known_optimum": 1500,
+        "algorithms": [
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47,
+          71,
+          101
+        ],
+        "structure_name": "construction",
+        "structure_value": "planted_bipartite_cover"
+      }
+    ],
+    "challenge_open": [
+      {
+        "id": "pace2019_vc_175",
+        "file": "../../../../benchmarks/minimum_vertex_cover/external/pace2019/instances/vc-exact_175.txt",
+        "n": 3523,
+        "m": 6446,
+        "known_optimum": null,
+        "best_known": null,
+        "algorithms": [
+          "heuristic1",
+          "heuristic2"
+        ],
+        "timeout": 60,
+        "seeds": [
+          11,
+          29,
+          47
+        ],
+        "optional_external": true,
+        "origin": "external",
+        "structure_name": "benchmark_collection",
+        "structure_value": "PACE2019_vertex_cover_exact",
+        "source": {
+          "collection": "PACE2019: Track 1 - Vertex Cover Instances",
+          "instance": "vc-exact_175.hgr",
+          "url": "https://zenodo.org/records/3368306",
+          "citation": "M. Ayaz Dzulfikar, Johannes K. Fichte, and Markus Hecher. PACE2019: Track 1 - Vertex Cover Instances. Zenodo, 2019. DOI: 10.5281/zenodo.3368306."
+        },
+        "download": {
+          "url": "https://zenodo.org/records/3368306/files/pace2019_track1_vc_exact_all.zip?download=1",
+          "format": "pace2019_vc",
+          "archive": "zip",
+          "member_id": "175",
+          "archive_md5": "33e9a2b7a064dce16ed1c5d1718a97ba"
+        },
+        "reference": {
+          "open_status": {
+            "url": "https://eprints.cs.univie.ac.at/6198/1/WeGotYouCovered.pdf",
+            "citation": "Demian Hespe, Sebastian Lamm, Christian Schulz, and Darren Strash. WeGotYouCovered: The Winning Solver from the PACE 2019 Implementation Challenge, Vertex Cover Track, 2020.",
+            "note": "Table 2 reports no minimum vertex-cover size for instance 175; none of the listed exact configurations solved it within the reported experiment. The course therefore does not claim a certified optimum for this challenge instance."
+          }
+        },
+        "normalization": "PACE vertices are converted from 1-based labels to the course 0-based simple undirected graph format. Self-loops are removed and duplicate/reversed edges are collapsed if present."
+      }
+    ]
+  }
+}

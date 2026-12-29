@@ -1,0 +1,276 @@
+{
+  "settings": {
+    "6": {
+      "geng_command": [
+        "/opt/homebrew/bin/geng",
+        "-q",
+        "6"
+      ],
+      "graph_count": 156,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "attempt_limit": 32,
+      "time_limit_seconds": 5.0,
+      "profile_attempts": true,
+      "h2_retry_policy": "score_swaps",
+      "python": "3.14.6",
+      "weights_sha256": "fe0c40bc3f58f5c5d7e2b55831fad37894b6b709aa5ddfb26840640cd74f7b2f"
+    },
+    "7": {
+      "geng_command": [
+        "/opt/homebrew/bin/geng",
+        "-q",
+        "7"
+      ],
+      "graph_count": 1044,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "attempt_limit": 32,
+      "time_limit_seconds": 5.0,
+      "profile_attempts": true,
+      "h2_retry_policy": "score_swaps",
+      "python": "3.14.6",
+      "weights_sha256": "fe0c40bc3f58f5c5d7e2b55831fad37894b6b709aa5ddfb26840640cd74f7b2f"
+    },
+    "8": {
+      "geng_command": [
+        "/opt/homebrew/bin/geng",
+        "-q",
+        "8"
+      ],
+      "graph_count": 12346,
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "attempt_limit": 32,
+      "time_limit_seconds": 5.0,
+      "profile_attempts": true,
+      "h2_retry_policy": "score_swaps",
+      "python": "3.14.6",
+      "weights_sha256": "fe0c40bc3f58f5c5d7e2b55831fad37894b6b709aa5ddfb26840640cd74f7b2f"
+    }
+  },
+  "results": [
+    {
+      "n": 6,
+      "heuristic": "h1",
+      "graphs": 156,
+      "trials": 468,
+      "first_trials": 468,
+      "first_misses": 143,
+      "first_max_gap": 2,
+      "first_graphs_any_miss": 83,
+      "first_graphs_all_miss": 1,
+      "gnn_trials": 0,
+      "gnn_misses": 0,
+      "gnn_max_gap": 0,
+      "gnn_graphs_any_miss": 0,
+      "gnn_graphs_all_miss": 0,
+      "final_trials": 468,
+      "final_misses": 0,
+      "final_max_gap": 0,
+      "final_graphs_any_miss": 0,
+      "final_graphs_all_miss": 0
+    },
+    {
+      "n": 6,
+      "heuristic": "h2",
+      "graphs": 156,
+      "trials": 468,
+      "first_trials": 468,
+      "first_misses": 6,
+      "first_max_gap": 1,
+      "first_graphs_any_miss": 2,
+      "first_graphs_all_miss": 2,
+      "gnn_trials": 465,
+      "gnn_misses": 3,
+      "gnn_max_gap": 1,
+      "gnn_graphs_any_miss": 1,
+      "gnn_graphs_all_miss": 1,
+      "final_trials": 468,
+      "final_misses": 0,
+      "final_max_gap": 0,
+      "final_graphs_any_miss": 0,
+      "final_graphs_all_miss": 0
+    },
+    {
+      "n": 7,
+      "heuristic": "h1",
+      "graphs": 1044,
+      "trials": 3132,
+      "first_trials": 3132,
+      "first_misses": 1132,
+      "first_max_gap": 3,
+      "first_graphs_any_miss": 653,
+      "first_graphs_all_miss": 27,
+      "gnn_trials": 0,
+      "gnn_misses": 0,
+      "gnn_max_gap": 0,
+      "gnn_graphs_any_miss": 0,
+      "gnn_graphs_all_miss": 0,
+      "final_trials": 3132,
+      "final_misses": 0,
+      "final_max_gap": 0,
+      "final_graphs_any_miss": 0,
+      "final_graphs_all_miss": 0
+    },
+    {
+      "n": 7,
+      "heuristic": "h2",
+      "graphs": 1044,
+      "trials": 3132,
+      "first_trials": 3132,
+      "first_misses": 126,
+      "first_max_gap": 1,
+      "first_graphs_any_miss": 42,
+      "first_graphs_all_miss": 42,
+      "gnn_trials": 3129,
+      "gnn_misses": 54,
+      "gnn_max_gap": 1,
+      "gnn_graphs_any_miss": 18,
+      "gnn_graphs_all_miss": 18,
+      "final_trials": 3132,
+      "final_misses": 0,
+      "final_max_gap": 0,
+      "final_graphs_any_miss": 0,
+      "final_graphs_all_miss": 0
+    },
+    {
+      "n": 8,
+      "heuristic": "h1",
+      "graphs": 12346,
+      "trials": 37038,
+      "first_trials": 37038,
+      "first_misses": 13875,
+      "first_max_gap": 3,
+      "first_graphs_any_miss": 8171,
+      "first_graphs_all_miss": 489,
+      "gnn_trials": 0,
+      "gnn_misses": 0,
+      "gnn_max_gap": 0,
+      "gnn_graphs_any_miss": 0,
+      "gnn_graphs_all_miss": 0,
+      "final_trials": 37038,
+      "final_misses": 6,
+      "final_max_gap": 1,
+      "final_graphs_any_miss": 6,
+      "final_graphs_all_miss": 0
+    },
+    {
+      "n": 8,
+      "heuristic": "h2",
+      "graphs": 12346,
+      "trials": 37038,
+      "first_trials": 37038,
+      "first_misses": 2190,
+      "first_max_gap": 2,
+      "first_graphs_any_miss": 730,
+      "first_graphs_all_miss": 730,
+      "gnn_trials": 37035,
+      "gnn_misses": 1164,
+      "gnn_max_gap": 2,
+      "gnn_graphs_any_miss": 388,
+      "gnn_graphs_all_miss": 388,
+      "final_trials": 37038,
+      "final_misses": 12,
+      "final_max_gap": 1,
+      "final_graphs_any_miss": 4,
+      "final_graphs_all_miss": 4
+    }
+  ],
+  "matched_bipartite_first_misses": [
+    {
+      "n": 6,
+      "heuristic": "h1",
+      "edge_counts": [
+        5,
+        6
+      ],
+      "bipartite_miss_rate": 0.407051282051282,
+      "other_miss_rate": 0.23076923076923078
+    },
+    {
+      "n": 6,
+      "heuristic": "h2",
+      "edge_counts": [
+        5,
+        6
+      ],
+      "bipartite_miss_rate": 0.0,
+      "other_miss_rate": 0.0
+    },
+    {
+      "n": 7,
+      "heuristic": "h1",
+      "edge_counts": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "bipartite_miss_rate": 0.5027322404371585,
+      "other_miss_rate": 0.2691590569852927
+    },
+    {
+      "n": 7,
+      "heuristic": "h2",
+      "edge_counts": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "bipartite_miss_rate": 0.09836065573770492,
+      "other_miss_rate": 0.0018508725542041248
+    },
+    {
+      "n": 8,
+      "heuristic": "h1",
+      "edge_counts": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "bipartite_miss_rate": 0.5265151515151516,
+      "other_miss_rate": 0.3251967392411366
+    },
+    {
+      "n": 8,
+      "heuristic": "h2",
+      "edge_counts": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "bipartite_miss_rate": 0.11647727272727272,
+      "other_miss_rate": 0.020052342971248353
+    }
+  ],
+  "h1_first_misses_with_redundant_vertex": {
+    "6": 132,
+    "7": 935,
+    "8": 10504
+  }
+}
